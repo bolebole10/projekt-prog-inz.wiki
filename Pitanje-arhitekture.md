@@ -1,10 +1,10 @@
 # Općenito
     • Arhitektura projekta temelji se na jasnoj podjeli između frontend i backend dijela
-    ## Frontend koristi:
+   ##  Frontend koristi:
     • **React** – za izradu korisničkog sučelja
     • **Vite** – za brz development i build alat
     •** Tailwind CSS** – za brzo stiliziranje i respon# zivni dizajn
-    ##Backend koristi:
+  ##   Backend koristi:
     • **ASP.NET Core** s pristupom Minimal APIs
 # Prednosti
     • Razvojni timovi mogu paralelno razvijati frontend i backend
